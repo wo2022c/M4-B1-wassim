@@ -1,0 +1,50 @@
+{
+  "architecture": "TiDE (neuralforecast 3.1.9)",
+  "entrainement": [
+    "2021-07-01",
+    "2025-06-30"
+  ],
+  "reglage": {
+    "input_size": 56,
+    "hidden_size": 64,
+    "dropout": 0.2,
+    "max_steps": 300,
+    "learning_rate": 0.001,
+    "decoder_output_dim": 8,
+    "temporal_decoder_dim": 32,
+    "temporal_width": 4,
+    "layernorm": false,
+    "scaler_type": "identity",
+    "batch_size": 2,
+    "windows_batch_size": 256
+  },
+  "graines": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "versions": {
+    "tide_serie": [],
+    "tide_calendrier": [
+      "ferie",
+      "veille_ferie",
+      "fetes_fin_annee",
+      "vacances_gb",
+      "vacances_es",
+      "vacances_fr",
+      "vacances_fr_zones",
+      "salon",
+      "congres"
+    ]
+  },
+  "echelle": {
+    "centre": 66.2245,
+    "ocean": 38.8179
+  },
+  "temps_entrainement_s": {
+    "TiDE série seule": 1.7,
+    "TiDE avec calendrier": 2.1
+  }
+}

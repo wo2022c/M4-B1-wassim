@@ -2,6 +2,15 @@
 
 > Squelette de départ du brief **M4B1** (FastIA).
 
+<!-- toc -->
+## Sommaire
+
+- [Structure](#structure)
+- [Démarrage](#démarrage)
+- [Données](#données)
+- [Règles](#règles)
+<!-- /toc -->
+
 ## Structure
 
 ```
@@ -14,6 +23,9 @@ notebooks/
 VEILLE_ARCHITECTURES.md       
 PROTOCOLE.md                  
 ANALYSE.md                    
+protocole.py                  # protocole du notebook 00, importé par les notebooks 01 et 02
+modeles/                      # modèles TiDE figés et leur réglage (notebook 01)
+resultats/                    # prévisions et synthèse 2025-2026 (notebook 02)
 ```
 
 `data/arrivees_2025_2026.csv` (juillet 2025 - juin 2026) est remis par le formateur à la tâche 8. Le déposer alors dans `data/`.
@@ -33,6 +45,8 @@ pip install -r requirements.txt
 ```
 
 Puis installer PyTorch et la bibliothèque de votre architecture (voir `requirements.txt`).
+
+Installer PyTorch avant `requirements.txt` : sinon `pip` télécharge la version pour carte graphique, plus lourde.
 
 ## Données
 
