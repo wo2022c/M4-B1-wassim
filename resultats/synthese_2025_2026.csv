@@ -1,0 +1,9 @@
+,MAE,MAE,RMSE,RMSE,WAPE %,WAPE %,Biais,Biais,MAE relative,Entraînement,Prévision
+hotel,centre,ocean,centre,ocean,centre,ocean,centre,ocean,,s,s
+Semaine précédente,34.1,21.7,44.8,29.7,43.0,47.6,0.2,-0.1,1.19,0.0,0.0
+Moyenne 4 semaines,27.8,18.8,36.4,24.9,35.0,41.2,-0.3,0.0,1.0,0.0,0.0
+Année précédente,32.4,19.8,43.9,26.4,40.9,43.4,-5.6,-2.6,1.109,0.0,0.0
+TiDE série seule,25.1,16.7,33.7,23.2,31.7,36.6,-6.3,-4.2,0.896,1.7,0.02
+TiDE avec calendrier,25.5,15.7,33.9,21.4,32.2,34.4,-7.0,-3.4,0.876,2.1,0.02
+Chronos-3 série seule,23.3,15.2,31.8,21.1,29.5,33.3,-5.0,-3.1,0.823,0.0,0.42
+Chronos-3 avec calendrier,22.4,14.3,30.1,19.9,28.2,31.4,-5.4,-2.7,0.783,0.0,2.74
