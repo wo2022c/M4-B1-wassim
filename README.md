@@ -23,6 +23,7 @@ notebooks/
 VEILLE_ARCHITECTURES.md       
 PROTOCOLE.md                  
 ANALYSE.md                    
+  03_timesfm.ipynb            # individuel : second modèle de fondation, TimesFM 3.0 en zero shot
 protocole.py                  # protocole du notebook 00, importé par les notebooks 01 et 02
 modeles/                      # modèles TiDE figés et leur réglage (notebook 01)
 resultats/                    # prévisions et synthèse 2025-2026 (notebook 02)

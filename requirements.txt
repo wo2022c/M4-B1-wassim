@@ -12,3 +12,5 @@ neuralforecast==3.1.9
 # Le modèle de fondation (tâche 10) s'installe de préférence dans son propre environnement.
 # Chronos-3 s'installe ici sans conflit avec les versions ci-dessus.
 chronos-forecasting==3.0.0
+# Second modèle de fondation, notebook 03. Poids sous licence non commerciale.
+timesfm==3.0.2
