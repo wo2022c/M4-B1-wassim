@@ -68,7 +68,6 @@ Calculées par hôtel, sur tous les jours prévus de tous les points de départ.
 | --- | --- | --- |
 | MAE (principale) | Moyenne de \|prévu − réel\| | En arrivées par jour, directement lisible pour le planning |
 | RMSE | Racine de la moyenne de (prévu − réel)² | Pénalise les grosses erreurs des jours de pointe (files d'attente) |
-| WAPE | Σ\|prévu − réel\| / Σ réel | Compare les deux hôtels malgré des niveaux différents |
 | Biais | Moyenne de (prévu − réel) | Signe de l'erreur : personnel en trop (> 0) ou en manque (< 0) |
 
 Les métriques sont aussi détaillées par horizon (1 à 14 jours), par saison, et entre jours d'événement et autres jours.

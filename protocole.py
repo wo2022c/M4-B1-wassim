@@ -61,13 +61,12 @@ def evaluer(construire, series, calendrier, plis=PLIS):
 
 
 def metriques(res, par="hotel"):
-    """MAE, RMSE, WAPE et biais (prévision - réel)."""
+    """MAE, RMSE et biais (prévision - réel)."""
     res = res.assign(e=res.prev - res.vrai)
     g = res.assign(ae=res.e.abs(), se=res.e**2).groupby(par)
     return pd.DataFrame({
         "MAE": g.ae.mean(),
         "RMSE": np.sqrt(g.se.mean()),
-        "WAPE %": 100 * g.ae.sum() / g.vrai.sum(),
         "Biais": g.e.mean(),
     }).round(1)
 
