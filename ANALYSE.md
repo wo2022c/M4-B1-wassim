@@ -7,6 +7,7 @@ Pour : Karim — Rédigé par : Wassim
 
 - [En une phrase](#en-une-phrase)
 - [Ce que montrent nos mesures](#ce-que-montrent-nos-mesures)
+- [Ce que disent les classements publiés](#ce-que-disent-les-classements-publiés)
 - [Limites](#limites)
 - [Conséquences pour le client](#conséquences-pour-le-client)
 <!-- /toc -->
@@ -42,6 +43,20 @@ La MAE relative rapporte la MAE à celle de la moyenne 4 semaines, en moyenne su
 - **L'horizon ne dégrade pas la prévision.** La deuxième semaine est aussi bien prévue que la première.
 
 La validation 2024-2025 annonçait le même classement : 22,1 et 13,0 pour Chronos-3, 24,5 et 13,9 pour TiDE.
+
+## Ce que disent les classements publiés
+
+Sources consultées le 15/12/2026.
+
+| Source | Ce qu'elle publie |
+|---|---|
+| [Fiche de Chronos-3](https://huggingface.co/amazon/chronos-3-small) (Amazon, décembre 2026) | Gain sur la référence naïve saisonnière, en prévision ponctuelle : 42 % sur fev-bench, 35 % sur GIFT-Eval, 38 % sur TIME pour la taille small |
+| [Dépôt de TimesFM](https://github.com/google-research/timesfm) (Google, août 2026) | TimesFM 3.0 annoncé premier sur les trois mêmes classements |
+| Classements [fev-bench](https://huggingface.co/spaces/autogluon/fev-leaderboard), [GIFT-Eval](https://huggingface.co/spaces/Salesforce/GIFT-Eval), [TIME](https://huggingface.co/spaces/Real-TSF/TIME-leaderboard) | Des dizaines de jeux de données et de tâches. Lus ici à travers ce qu'en rapportent les deux éditeurs |
+
+- **Ce qu'ils permettent de conclure.** En moyenne sur beaucoup de séries, les modèles de fondation battent largement les références naïves sans entraînement. Notre mesure va dans le même sens.
+- **Ce qu'ils ne permettent pas de conclure.** Une moyenne sur des centaines de séries ne dit rien de nos deux hôtels. Notre gain sur la moyenne 4 semaines est de 22 %, loin des 35 à 42 % publiés : nos séries sont très bruitées. Les chiffres viennent des éditeurs eux-mêmes, et deux éditeurs se disent chacun premier. Les classements ne testent ni nos événements rares, ni notre calendrier, ni le coût chez un client.
+- **Ce que notre mesure ajoute.** Un protocole identique pour tous les modèles, sur des séries que les modèles n'ont pas pu voir, avec un intervalle sur chaque écart.
 
 ## Limites
 
