@@ -20,6 +20,9 @@ Binôme : Wassim, Fred, Nelson — Date de la veille : 15/12/2026
 - Variables externes connues à l'avance : le calendrier. Effets mesurés :
   - Centre : salon ×2,1, congrès ×1,4.
   - Océan : vacances britanniques ×1,5, vacances espagnoles ×1,4.
+- Contraintes retenues pour le choix :
+  - variables externes : l'architecture doit utiliser le calendrier connu sur les 14 jours à prévoir ;
+  - temps d'entraînement : un réglage par validation croisée demande plus de 100 entraînements.
 
 ## Architectures recensées
 
@@ -48,6 +51,6 @@ Chronos et TimesFM ne s'entraînent pas : ils servent de point de comparaison en
 
 | Membre du binôme | Architecture | Pourquoi, au regard de nos séries et de nos contraintes |
 |---|---|---|
-| Wassim | TiDE (neuralforecast) | Les effets du calendrier sont forts et propres à chaque hôtel (salon ×2,1 au Centre, vacances GB ×1,5 à l'Océan). TiDE les prend en compte jour par jour sur l'horizon. Sa partie linéaire suit les saisonnalités hebdomadaire et annuelle. |
-| Fred | N-HiTS (neuralforecast) | La série combine des motifs à plusieurs échelles : semaine, saison, année. N-HiTS traite chaque échelle dans un bloc distinct. Le calendrier entre comme variable future. |
-| Nelson | LightGBM (lightgbm) | Les événements ont des effets de seuil, très différents selon l'hôtel (salon ×2,1 au Centre, ×0,86 à l'Océan). Les arbres captent ces effets et leurs interactions avec le jour de la semaine. Approche sans réseau de neurones, utile comme point de comparaison. |
+| Wassim | TiDE (neuralforecast) | Les effets du calendrier sont forts et propres à chaque hôtel (salon ×2,1 au Centre, vacances GB ×1,5 à l'Océan). TiDE les prend en compte jour par jour sur l'horizon. Sa partie linéaire suit les saisonnalités hebdomadaire et annuelle. Variables externes : passées et futures. Temps d'entraînement : faible, 2 secondes mesurées par entraînement. |
+| Fred | N-HiTS (neuralforecast) | La série combine des motifs à plusieurs échelles : semaine, saison, année. N-HiTS traite chaque échelle dans un bloc distinct. Variables externes : le calendrier entre comme variable future. Temps d'entraînement : faible, blocs MLP. |
+| Nelson | LightGBM (lightgbm) | Les événements ont des effets de seuil, très différents selon l'hôtel (salon ×2,1 au Centre, ×0,86 à l'Océan). Les arbres captent ces effets et leurs interactions avec le jour de la semaine. Approche sans réseau de neurones, utile comme point de comparaison. Variables externes : le calendrier entre comme colonnes. Temps d'entraînement : très faible. |
